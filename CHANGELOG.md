@@ -9,6 +9,7 @@ The first version.
 
 - A place for Claude to keep code, data, keys and notes
 - Setup from just the link, or from one file someone sends you
+- Using your tools from any project on your computer
 - Finding the fastest free way to reach something, with Claude doing most of the work of getting a key
 - Saving keys from the clipboard, and keeping to rate limits
 - Sharing a setup as one file

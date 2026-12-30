@@ -15,7 +15,7 @@ Be quick, and don't narrate. They should go from nothing to a working result wit
    - Windows: `winget install --id=astral-sh.uv -e`
    - Mac or Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
    - If `uv` isn't found afterwards, use its full path, `~/.local/bin/uv`.
-2. **Run `python3 sourdough.py setup`.** If it warns that the folder is synced to a cloud drive, move Sourdough first.
+2. **Run `python3 sourdough.py setup`.** It also makes Sourdough work from any project on this computer. If it warns that the folder is synced to a cloud drive, move Sourdough first.
 3. **Start `workspace/NOTES.md`** with the Python command and what you know about them.
 
 If they copied in a `workspace/` folder from another computer, keep it and get its tools running again.
@@ -46,6 +46,6 @@ them, and go from there.
 
 End with how to use it and one thing to try, as shown in `CLAUDE.md`.
 
-If you started in a different folder, get them into this one for next time. In the desktop app, run
-`python3 sourdough.py launch "the thing to try"`, which opens a new session here with that already typed in. Tell them to
-approve the folder and press Enter. In a terminal, give them the `cd` and `claude` commands.
+Tell them they can ask from any project, not only this folder. New sessions pick it up, so if it doesn't work in one that's
+already open, start another. To open Sourdough itself in the Claude desktop app, run
+`python3 sourdough.py launch "the thing to try"`.

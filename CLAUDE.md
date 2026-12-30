@@ -18,6 +18,10 @@ Everything goes in `workspace/`, which git ignores. Organize it however suits th
 - `keys.env`: API keys
 - `NOTES.md`: what you've built, how to run it, and what to remember. Keep it current, because it's all the next session knows.
 
+Setup also adds a small `sourdough` skill to the person's own AI settings, so they can use all this from any project. When you
+add or remove something, update what it says it can do, with everything in one list:
+`python3 sourdough.py everywhere "track FedEx packages, catch up on Discord"`
+
 Leave the files outside `workspace/` alone unless they're working on Sourdough itself. Then see `MAINTAINING.md`.
 
 ## Working with the person

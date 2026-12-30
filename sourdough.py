@@ -6,12 +6,14 @@
   add NAME ...       add empty lines for new keys to the key file
   paste NAME         save the key you just copied, straight from the clipboard
   open               open the key file in a text editor
+  everywhere [WHAT]  make Sourdough work from any folder, and say what it can do, such as "track packages"
   run COMMAND ...    run a tool with your keys and rate limits available
   check FILE         look for keys and private details in a file before sharing it
   limits             show the rate limit recorded for each service
   link [PROMPT]      print a link that opens this folder in the Claude app, with a prompt filled in
   launch [PROMPT]    open this folder in the Claude app, with a prompt filled in
 """
+import json
 import os
 import re
 import shutil
@@ -52,6 +54,29 @@ NOTES_HEADER = """\
 ## Tools and connections
 """
 
+# A skill in the person's own AI settings, so other projects know about this folder.
+EVERYWHERE_MARK = "<!-- Written by sourdough.py. Changes here are overwritten. -->"
+EVERYWHERE = """\
+---
+name: sourdough
+description: {description}
+---
+{mark}
+<!-- can do: {can_do} -->
+
+# Use Sourdough from here
+
+The person's connections, tools, keys and data are in `{root}`. Use them from whatever folder you're in now, without asking
+the person to switch.
+
+1. Read `{root}/workspace/NOTES.md` for what's there and how to run it, and `{root}/CLAUDE.md` for how to work. The skills it
+   names are in `{root}/.claude/skills/`.
+2. Run tools with full paths, such as `python3 "{root}/sourdough.py" run python3 "{root}/workspace/tools/NAME/NAME.py"`. Use the
+   Python command from the notes.
+3. If there's no tool for it yet, connect or build it in Sourdough, not in the current project, so it works everywhere.
+4. Put results in the current project only when they're for that project. Never copy keys into it.
+"""
+
 
 def save_private(text):
     KEYS.write_text(text, encoding="utf-8")
@@ -66,6 +91,31 @@ def setup():
     notes = WORKSPACE / "NOTES.md"
     if not notes.exists():
         notes.write_text(NOTES_HEADER, encoding="utf-8")
+
+
+def everywhere(can_do=""):
+    home = Path.home()
+    folders = [home / ".claude/skills"] if (home / ".claude").exists() else []
+    if any((home / name).exists() for name in (".agents", ".codex", ".cursor")):
+        folders.append(home / ".agents/skills")
+    if (home / ".gemini").exists():
+        folders.append(home / ".gemini/config/skills")
+    for folder in folders or [home / ".claude/skills"]:
+        path = folder / "sourdough" / "SKILL.md"
+        old = path.read_text(encoding="utf-8") if path.exists() else ""
+        if old and EVERYWHERE_MARK not in old:
+            print(f"Left {path} alone, because it's a different skill with the same name.")
+            continue
+        found = re.search(r"<!-- can do: (.*) -->", old)
+        what = " ".join(can_do.split()) or (found[1] if found else "")
+        description = ("The person's own connections and tools, usable from any project. "
+                       + (f"Can already: {what}. " if what else "")
+                       + "Use when they want information from, or something done in, an outside service, app or account, "
+                       "ask for one of these tools, or mention Sourdough.")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(EVERYWHERE.format(description=json.dumps(description, ensure_ascii=False), mark=EVERYWHERE_MARK,
+                                          can_do=what, root=ROOT.as_posix()), encoding="utf-8")
+        print(f"Works from any folder: {path}")
 
 
 def parse(line):
@@ -219,6 +269,9 @@ def main():
         print(f"Ready: {WORKSPACE}\nKey file: {KEYS}\nOpen in the Claude app: {app_link()}")
         if any(word in str(ROOT).lower() for word in SYNCED):
             print("WARNING: this folder looks like it's synced to a cloud drive, so keys saved here would be copied there.")
+        everywhere()
+    elif action == "everywhere":
+        everywhere(" ".join(rest))
     elif action == "keys":
         show_keys()
     elif action == "add":

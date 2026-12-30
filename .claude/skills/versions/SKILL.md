@@ -26,6 +26,6 @@ ask before replacing them.
 
 ## Afterwards
 
-Check that `python3 sourdough.py keys` still lists their keys. Then tell them which version they're on, what's different in
+Run `python3 sourdough.py setup` again, and check that `python3 sourdough.py keys` still lists their keys. Then tell them which version they're on, what's different in
 a line or two, and that they need to start a new session for it to take effect. If they chose an older version on
 purpose, write that in `workspace/NOTES.md` so nobody updates it without asking.

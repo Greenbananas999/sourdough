@@ -36,6 +36,8 @@ Claude, and it sets up the same connections and tools for them. Your keys and da
 
 ## Good to know
 
+- **It works from any project.** Setup adds a small `sourdough` skill to your AI's own settings that points to this folder, so
+  you can ask from wherever you are. To undo that, delete `.claude/skills/sourdough` in your home folder.
 - **Your things stay in `workspace/`** on your computer. They're never uploaded to GitHub, so back that folder up if you'd miss it.
 - **Don't paste keys into the chat.** Claude saves them another way, as plain text on your computer.
 - **New computer?** Set up Sourdough there, then copy your `workspace/` folder into it.

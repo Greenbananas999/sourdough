@@ -73,7 +73,15 @@
       "PowerShell(uv run --no-project python sourdough.py limits)",
       "PowerShell(uv run --no-project python sourdough.py link *)",
       "PowerShell(uv run --no-project python sourdough.py launch *)",
-      "PowerShell(uv run --no-project python sourdough.py check *)"
+      "PowerShell(uv run --no-project python sourdough.py check *)",
+      "Bash(python3 sourdough.py everywhere *)",
+      "Bash(python sourdough.py everywhere *)",
+      "Bash(py sourdough.py everywhere *)",
+      "Bash(uv run --no-project python sourdough.py everywhere *)",
+      "PowerShell(python3 sourdough.py everywhere *)",
+      "PowerShell(python sourdough.py everywhere *)",
+      "PowerShell(py sourdough.py everywhere *)",
+      "PowerShell(uv run --no-project python sourdough.py everywhere *)"
     ],
     "deny": [
       "Read(/workspace/keys.env)"
