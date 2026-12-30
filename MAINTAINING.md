@@ -6,6 +6,7 @@ This is for changing the starter that everyone downloads, not for building your 
   Check the changes, and `git status`, before every commit.
 - **Don't add people's tools.** Everyone's copy is meant to be different. Tools travel as setup files, so this stays a
   small starter instead of a collection.
+- **Keep it light.** Extra rules and limits belong in people's own copies and setup files, not here.
 - **Keep it small.** `CLAUDE.md` is read in every session. Put details in a skill or a recipe.
 - **Don't break older versions.** People switch between versions with the same `workspace/`. Add to its layout
   if you need to, but don't rename or move what's there.

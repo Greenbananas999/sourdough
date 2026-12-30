@@ -20,7 +20,8 @@ Like a sourdough starter, everyone takes home the same one, feeds it, and ends u
 ## Set up a teammate
 
 Say "I want to share this with a teammate." Claude makes one file with what they need. Email it to them. They drop it into
-Claude, and it sets up the same connections and tools for them. Your keys and data aren't in it.
+Claude, and it sets up the same connections and tools for them. Your keys and data aren't in it. If you want limits, such as
+"never post anything," tell Claude and it puts them in the file.
 
 ## Things to ask for
 

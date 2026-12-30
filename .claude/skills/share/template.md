@@ -36,6 +36,10 @@ Set this up on this person's computer, start to finish.
 - **Good output looks like:** {made-up example}
 - **First thing to try:** {a quick, real request in their words}
 
+### House rules
+
+- {Anything the sender wants this setup to always or never do, such as "never post in Discord"}
+
 ### Ask them
 
 - {Only what differs for each person, such as which channels or what time}

@@ -10,7 +10,8 @@ the services and builds the tools. It has instructions, not code.
 
 1. **Work out what to include.** Look through `workspace/`, tell the person what they have in plain words, and talk through what the
    other person needs. Leave out the rest, including parts of a tool that show things the other person shouldn't see, and
-   don't mention in the file that anything was left out. If they've already said what to share, go straight to writing it.
+   don't mention in the file that anything was left out. If they want limits on what the setup does, put them under "House
+   rules." Don't add any they didn't ask for. If they've already said what to share, go straight to writing it.
 2. **Write it** to `workspace/shared/<short-name>-sourdough.md`, using [template.md](template.md). Read the code, not only the
    notes. Include everything that would save the other Claude time: exact links and clicks for each key, addresses, fields,
    limits, odd behavior, fixes, and what good output looks like. Length doesn't matter.
