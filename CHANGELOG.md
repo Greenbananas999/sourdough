@@ -1,0 +1,15 @@
+# Versions
+
+Every version stays available on the [releases page](https://github.com/Greenbananas999/sourdough/releases).
+To use an older one, tell Claude which version you want. Your `workspace/` folder isn't touched.
+
+## 0.1.0
+
+The first version.
+
+- Setup that Claude runs for you from just the link
+- Connecting services, with Claude doing most of the work of getting an API key
+- Saving a key straight from the clipboard, so it never goes in the chat
+- Rate limits looked up and kept to for every service
+- Recipes for Airtable, Discord, FedEx, OpenAI and Slack
+- Switching between versions

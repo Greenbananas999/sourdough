@@ -1,0 +1,17 @@
+# Everything you and Claude build lives in workspace/ and never goes to GitHub.
+/workspace/
+
+# Safety net, in case a key or personal setting lands somewhere else.
+*.env
+.env*
+*.token
+*.pem
+*.key
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+
+__pycache__/
+node_modules/
+.venv/
+.DS_Store
