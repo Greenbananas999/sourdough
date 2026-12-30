@@ -2,13 +2,14 @@
 # {What this sets up}
 
 **To use this file:** get the [Claude desktop app](https://claude.com/download) (you need a paid plan), click the **Code** tab, choose
-**Local**, drop this file in and say **Set this up for me**.
+**Local**, drop this file in and say **Set this up for me**. Other AIs that can work on your computer, such as Codex in the ChatGPT
+desktop app, should work too.
 
 **Afterwards, you can ask things like:** {"Where are my packages?"}
 
 ---
 
-## For Claude
+## For Claude, or whichever AI is reading this
 
 Set this up on this person's computer, start to finish.
 

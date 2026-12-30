@@ -13,4 +13,5 @@ The first version.
 - Saving keys from the clipboard, and keeping to rate limits
 - Sharing a setup as one file
 - Recipes for Airtable, Discord, FedEx, OpenAI and Slack
+- Support for other AIs that can work on your computer, such as Codex, Antigravity, Cursor and Copilot
 - Switching between versions

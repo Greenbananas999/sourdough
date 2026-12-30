@@ -17,6 +17,10 @@ Like a sourdough starter, everyone takes home the same one, feeds it, and ends u
 
 **Did someone send you a setup file?** Drop it in instead, and say "Set this up for me."
 
+**Not using Claude?** Sourdough works best with Claude, but any AI that can work on your computer should manage, such as Codex
+in the ChatGPT desktop app, Google Antigravity, Cursor or GitHub Copilot in VS Code. Give it the same message. A normal chat on a website
+or phone can't do it.
+
 ## Set up a teammate
 
 Say "I want to share this with a teammate." Claude makes one file with what they need. Email it to them. They drop it into
@@ -42,10 +46,11 @@ Claude, and it sets up the same connections and tools for them. Your keys and da
 
 Someone gave you this link because they want Sourdough on their computer. Do the setup yourself:
 
-1. Check that you can run commands on their computer. If you can't, tell them to open the Claude desktop
-   app's **Code** tab, choose **Local**, and paste the link there. Then stop.
+1. Check that you can run commands on their computer. If you can't, tell them which app to open instead, and to paste the
+   link there. For Claude, that's the desktop app's **Code** tab with **Local** chosen. For ChatGPT, it's Codex in the
+   desktop app, with a local folder. Then stop.
 2. Pick a folder outside OneDrive, iCloud, Dropbox and other synced folders, such as `sourdough` in their
    home folder. If Sourdough is already there, use that copy.
 3. Run `git clone https://github.com/Greenbananas999/sourdough.git` there. Without git, download and unzip
    `https://github.com/Greenbananas999/sourdough/archive/refs/heads/main.zip` instead.
-4. Read `CLAUDE.md` in the new folder, then follow `.claude/skills/setup/SKILL.md`.
+4. Read `CLAUDE.md` in the new folder (and `AGENTS.md` first, if you aren't Claude), then follow `.claude/skills/setup/SKILL.md`.

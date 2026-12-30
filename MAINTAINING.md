@@ -8,6 +8,8 @@ This is for changing the starter that everyone downloads, not for building your 
   small starter instead of a collection.
 - **Keep it light.** Extra rules and limits belong in people's own copies and setup files, not here.
 - **Keep it small.** `CLAUDE.md` is read in every session. Put details in a skill or a recipe.
+- **Other AIs** use `AGENTS.md`, `GEMINI.md` and the short pointers in `.agents/skills/`. If you add a skill or change its
+  description in `.claude/skills/`, do the same there.
 - **Don't break older versions.** People switch between versions with the same `workspace/`. Add to its layout
   if you need to, but don't rename or move what's there.
 - **Recipes** hold what the official documentation says today, with links and the date checked. They're directions
