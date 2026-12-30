@@ -1,35 +1,26 @@
 # Sourdough
 
-A starter for building your own tools with Claude. Like a sourdough starter, everyone takes home the same
-one, feeds it, and ends up with something different.
+A place for Claude to work on your computer. It gives Claude somewhere to keep code, spreadsheets, data and keys, so it can
+connect to the things you use and build whatever you need. You don't need to know how to code.
 
-Tell Claude what you want to know, connect or automate. It finds the fastest free way to do it, builds a tool on
-your computer if you'll need it again, and asks for you only when it has to. You don't need to know how to code.
+Like a sourdough starter, everyone takes home the same one, feeds it, and ends up with something different.
 
 ## Start
 
-1. **Get the Claude desktop app:** [claude.com/download](https://claude.com/download). Claude Code, the part
-   that builds things, needs a paid plan.
-2. **Click the Code tab** and choose **Local**, with any folder.
+1. **Get the Claude desktop app:** [claude.com/download](https://claude.com/download). You need a paid plan.
+2. **Click the Code tab** and choose **Local**, with any folder. If there's an **Auto** mode, pick it for fewer pop-ups.
 3. **Paste this:**
 
    ```
    Set this up for me: https://github.com/Greenbananas999/sourdough
    ```
 
-Claude does the rest.
+**Did someone send you a setup file?** Drop it in instead, and say "Set this up for me."
 
-## Share your setup
+## Set up a teammate
 
-Say "I want to share this with a teammate." Claude tells you what you have to share, then makes one file with the instructions
-for it. Send them the file. They drop it into Claude, and it sets up Sourdough, helps them get their own keys, and builds
-the same tools for them. Your keys and data aren't in it.
-
-You choose what goes in it, so a manager with a hundred connections can send someone just the five they need. The file
-decides what gets built. What each person can actually see depends on their own key, so give people keys with only the
-access they need.
-
-**Did someone send you a file?** Do steps 1 and 2 above, then drop the file into the chat and say "Set this up for me."
+Say "I want to share this with a teammate." Claude makes one file with what they need. Email it to them. They drop it into
+Claude, and it sets up the same connections and tools for them. Your keys and data aren't in it.
 
 ## Things to ask for
 
@@ -38,20 +29,13 @@ access they need.
 - "Every morning, check these websites and tell me if one is down."
 - "Turn the CSV files I drop in this folder into one clean spreadsheet."
 
-## Why it works this way
-
-Your copy is meant to get messy. Build whatever you want in it, and don't worry about keeping it tidy enough to share. When
-someone wants what you have, you send instructions instead of code, and their Claude builds a version that fits them.
-This project stays small, and everyone's copy ends up a little different.
-
 ## Good to know
 
-- **Your things stay in one folder.** Keys, tools, data and notes all go in `workspace/`, which is never
-  uploaded to GitHub. Back it up yourself if you'd miss it.
-- **Don't paste keys into the chat.** Claude saves them another way. They're stored as plain text on your
-  computer, so keep the folder out of OneDrive, iCloud and Dropbox.
-- **New computer?** Set up Sourdough there, then copy your `workspace/` folder into it privately.
+- **Your things stay in `workspace/`** on your computer. They're never uploaded to GitHub, so back that folder up if you'd miss it.
+- **Don't paste keys into the chat.** Claude saves them another way, as plain text on your computer.
+- **New computer?** Set up Sourdough there, then copy your `workspace/` folder into it.
 - **Want an older version?** Ask Claude to switch, or see [all versions](https://github.com/Greenbananas999/sourdough/releases).
+- **Your copy is yours.** What Claude builds in it is up to you to check and look after.
 
 ## If you're an AI agent
 
@@ -63,5 +47,4 @@ Someone gave you this link because they want Sourdough on their computer. Do the
    home folder. If Sourdough is already there, use that copy.
 3. Run `git clone https://github.com/Greenbananas999/sourdough.git` there. Without git, download and unzip
    `https://github.com/Greenbananas999/sourdough/archive/refs/heads/main.zip` instead.
-4. Read `CLAUDE.md` in the new folder and follow it, starting with `.claude/skills/setup/SKILL.md`.
-5. If they gave you a setup file, follow `.claude/skills/use-setup/SKILL.md` next.
+4. Read `CLAUDE.md` in the new folder, then follow `.claude/skills/setup/SKILL.md`.

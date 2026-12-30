@@ -1,61 +1,41 @@
-<!-- Fill in every {part}. Remove sections and lines that don't apply, and this comment. -->
-# {What this sets up, such as "Package tracking and Discord catch-up"}
+<!-- Fill in every {part}, and remove whatever doesn't apply, including this comment. -->
+# {What this sets up}
 
-**To use this file:** open the [Claude desktop app](https://claude.com/download), click the **Code** tab, choose **Local**,
-drop this file into the chat and say "Set this up for me." You need a paid Claude plan.
+**To use this file:** get the [Claude desktop app](https://claude.com/download) (you need a paid plan), click the **Code** tab, choose
+**Local**, drop this file in and say **Set this up for me**.
 
-{One or two sentences on what they'll be able to do afterwards, with an example of something to say to Claude.}
+**Afterwards, you can ask things like:** {"Where are my packages?"}
 
 ---
 
 ## For Claude
 
-The person who gave you this file wants the setup below on their computer. It was made with Sourdough {VERSION}, a starter
-for building tools with Claude.
+Set this up on this person's computer, start to finish.
 
-1. If Sourdough isn't on this computer, get it from https://github.com/Greenbananas999/sourdough and follow the
-   "If you're an AI agent" part of its README.
-2. Follow `.claude/skills/use-setup/SKILL.md` in the Sourdough folder, using the rest of this file.
+1. If Sourdough isn't here yet, get it from https://github.com/Greenbananas999/sourdough, following the "If you're an AI agent" part
+   of its README.
+2. Follow `.claude/skills/setup/SKILL.md` in that folder, with the rest of this file as the setup file.
 
-**About the person:** {how comfortable they are with computers, or "Not known"}
-
-### What they need
-
-| Service | What they need | Cost | How long |
-| --- | --- | --- | --- |
-| {Service} | {their own login, an admin's approval, a key from the sender} | {Free} | {5 minutes} |
+**About them:** {how technical they are, what they do}
 
 ### Connection: {Service}
 
-- **Used for:** {tool names}
-- **Get the key:** {exact page link, clicks and settings}
-- **Access to choose:** {the least that works}
-- **Save as:** `{KEY_NAME}`
-- **Whose key:** {their own / ask the sender for it privately}
-- **Rate limits:** {every limit, any penalty, the official source link and the date checked}
-- **Works like this:** {base address, how to sign in, and anything unusual}
-- **Watch out for:** {what went wrong last time and how it was fixed}
-- **Test it with:** {one small read-only request, and what a good reply looks like}
+- **How:** {connector, browser, API key}
+- **Get the key:** {exact link, clicks, settings and access to choose}
+- **Save as:** `{KEY_NAME}`, {their own / ask the sender for it privately}
+- **Cost and approval:** {free, who has to approve}
+- **Rate limits:** {limits, source link, date checked}
+- **How it works:** {address, sign-in, anything odd, problems and fixes}
+- **Test:** {one small request and what a good reply looks like}
 
 ### Tool: {name}
 
-- **What it does:** {in plain words}
-- **People ask for it like this:** {"Where are my packages?"}
-- **How it gets the answer:** {a web page, the browser, a connector or an API, and why that way}
-- **Uses:** {services, sites they need to be signed in to, keys, packages, other tools}
-- **How it should behave:** {inputs, steps, options, defaults, order, wording, and why each choice was made}
-- **Technical details:** {for code: requests, fields, formats, how much to fetch at once. For the browser: exact pages, what to click and what to read}
-- **When something goes wrong:** {missing key, nothing found, limit reached, partly failed}
-- **Runs:** {when asked / on a schedule, and how often}
-- **Good output looks like:**
+- **What it does:** {in plain words, and how people ask for it}
+- **How it should behave:** {inputs, steps, options, defaults, wording, what to do when something's missing}
+- **Technical details:** {requests, fields and formats, or exact pages and what to read on them}
+- **Good output looks like:** {made-up example}
+- **First thing to try:** {a quick, real request in their words}
 
-  ```
-  {made-up example}
-  ```
+### Ask them
 
-- **It works when:** {checks to run}
-- **First thing to try:** {a safe, read-only request in the person's words that gives a real result in seconds}
-
-### Ask them about
-
-- {Anything that's different for each person, such as which channels, which spreadsheet or what time}
+- {Only what differs for each person, such as which channels or what time}

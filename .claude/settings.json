@@ -1,6 +1,7 @@
 {
   "permissions": {
     "allow": [
+      "Edit(/workspace/**)",
       "Bash(python3 sourdough.py setup)",
       "Bash(python3 sourdough.py keys)",
       "Bash(python3 sourdough.py add *)",
