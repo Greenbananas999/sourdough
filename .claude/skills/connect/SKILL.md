@@ -1,33 +1,61 @@
 ---
 name: connect
-description: Connect to an outside service, app, website or API, including getting the API key with as little work for the person as possible. Use when they want data from or control of a service, when you can't reach something because it needs a login or key, when a request fails with 401 or 403, or when they mention an API key.
+description: Connect to an outside service, app, website or API, or get information from one, in the fastest free way, whether that's online, a connector, the browser or an API key. Use when they want something from a service or site, when you can't reach something because it needs a login or key, when a request fails with 401 or 403, or when they mention an API key.
 ---
 
 # Connect a service
 
-Aim for the first real result as fast as possible. Do every step you can yourself.
+The goal is the person's result, as fast and as cheaply as possible, and free if it can be. How you get it doesn't matter.
+Do every step you can yourself.
 
-## 1. Find the easiest way in
+## 1. Pick the fastest free way
 
-Take the first of these that does the job:
+Work down this list and stop at the first one that does the job. Mix them when that's quicker.
 
-1. Something already in `workspace/NOTES.md` or `workspace/tools/`.
-2. A Claude connector. The person only signs in, and there's no key. Tell them where to click to add it.
-3. A public source that needs no key.
-4. An API key.
+1. **Something they already have,** in `workspace/NOTES.md` or `workspace/tools/`.
+2. **Look it up online.** A search or a public page needs no sign-in, key or code.
+3. **A Claude connector.** The person only signs in. Tell them where to click to add it.
+4. **The website itself, in a browser.** Go to the page and read it, like the person would.
+5. **A free API.** Look for a recipe in `recipes/` beside this file and in `workspace/recipes/`, and read only that one. The
+   official documentation wins if they differ.
+6. **A paid API,** only when nothing above can do it. See "If it costs money".
 
-Before going for a key, look for a recipe in `recipes/` beside this file and in `workspace/recipes/`. Read only the one
-you need. Recipes can be out of date, so trust the service's official documentation when they differ.
+Then think about how often they'll need it:
 
-Check the current official documentation for cost, approval and rate limits. If it costs money, needs a business
-account, or needs someone else to approve it, say so before they start, and offer another way if there is one.
+- **Once, or now and then:** just get the answer. Don't build anything first.
+- **Often, but only a few things at a time:** save the browser steps as a tool, so next time is quick. See "Building a tool" in
+  `CLAUDE.md`.
+- **Many items, on a schedule, or while they're away:** an API is usually faster and steadier, and uses less of their Claude
+  limit. Give them the answer another way first if they're waiting for it.
+
+If you get the answer without a key, skip to step 5.
+
+### Using a browser
+
+- **Encourage it.** For sites they're already signed in to, [Claude in Chrome](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn)
+  is best, because there's nothing to sign in to again. If they don't have it, suggest it the first time it would save
+  them work. The desktop app's built-in browser works too, with nothing to install.
+- **Only read,** unless they asked for a change.
+- **Be a good visitor.** Open only the pages you need, at a normal pace, and don't copy a site in bulk. If the site's
+  terms don't allow automated use, or it shows a block or a CAPTCHA, don't work around it. Use another way.
+
+### If it costs money
+
+Check the price, free allowance and approval steps in the official documentation before they sign up for anything.
+
+- **Stay in the free allowance when there is one.** Record it as a limit in step 2, so tools stop before it runs out.
+- **If they'd have to pay,** say what it would cost for how much they'd use it, name the best free way and what they'd
+  lose with it, and let them choose. Never enter payment details or start a trial that charges later.
+- **If they choose to pay,** help them set a spending cap with the service first, and record a limit that fits their budget.
+
+If it needs a business account or someone else's approval, say that before they start too.
 
 ## 2. Record the rate limits
 
 Do this before the first call. Find the limits for their plan in the official documentation and add them to
 `workspace/limits.json`. The format is at the top of `polite.py`.
 
-- Record every limit that applies: per second, per minute, per day, per month.
+- Record every limit that applies: per second, per minute, per day, per month, and any free allowance.
 - If a limit is per user, per project or shared with other apps, record a smaller share of it.
 - If the documentation gives no number, record 1 call per second and 1,000 per day, and note that it's a guess.
 - Note any penalty for going over, such as a temporary block, in the tool's README.

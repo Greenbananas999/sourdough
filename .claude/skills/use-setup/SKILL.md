@@ -37,6 +37,8 @@ tool or key without asking.
    file. How you write the code is up to you.
 5. Work out the "Ask them about" answers from what you know, and ask only for the rest, when you need it.
 
+If the file has two or more separate tools that need code, use the `build-many` skill for steps 2 to 4.
+
 Give them something that works early. Don't wait for every service before you show the first result.
 
 ## 4. Finish

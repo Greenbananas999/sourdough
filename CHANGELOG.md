@@ -10,6 +10,8 @@ The first version.
 - Setup that Claude runs for you from just the link
 - A quick guide and a test to try as soon as something is ready
 - Connecting services, with Claude doing most of the work of getting an API key
+- Picking the fastest free way to get something: online, a connector, the browser or an API
+- Building several tools at once
 - Saving a key straight from the clipboard, so it never goes in the chat
 - Rate limits looked up and kept to for every service
 - Sharing a setup with someone else as one file, which their Claude builds from

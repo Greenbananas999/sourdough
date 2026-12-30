@@ -41,9 +41,10 @@ for building tools with Claude.
 
 - **What it does:** {in plain words}
 - **People ask for it like this:** {"Where are my packages?"}
-- **Uses:** {services, keys, packages, other tools}
+- **How it gets the answer:** {a web page, the browser, a connector or an API, and why that way}
+- **Uses:** {services, sites they need to be signed in to, keys, packages, other tools}
 - **How it should behave:** {inputs, steps, options, defaults, order, wording, and why each choice was made}
-- **Technical details:** {requests, fields, formats, how much to fetch at once}
+- **Technical details:** {for code: requests, fields, formats, how much to fetch at once. For the browser: exact pages, what to click and what to read}
 - **When something goes wrong:** {missing key, nothing found, limit reached, partly failed}
 - **Runs:** {when asked / on a schedule, and how often}
 - **Good output looks like:**

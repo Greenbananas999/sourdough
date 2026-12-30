@@ -1,7 +1,8 @@
 # FedEx
 
 Checked 2026-12-30. It takes a FedEx login and an organization on the developer site, which may ask for a shipping
-account number. For just one or two packages, a tracking link is quicker.
+account number. For a few packages now and then, skip the key: open
+`https://www.fedex.com/fedextrack/?trknbr=NUMBER` for them, which shows the status.
 
 - **Start:** https://developer.fedex.com/api/en-us/home.html > sign in > **My Projects**
 - **First time only:** **Create an organization**, as a company that ships with FedEx.

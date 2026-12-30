@@ -3,8 +3,8 @@
 A starter for building your own tools with Claude. Like a sourdough starter, everyone takes home the same
 one, feeds it, and ends up with something different.
 
-Tell Claude what you want to connect or automate. It sets up the connection, builds the tool on your
-computer, and asks for you only when it needs you. You don't need to know how to code.
+Tell Claude what you want to know, connect or automate. It finds the fastest free way to do it, builds a tool on
+your computer if you'll need it again, and asks for you only when it has to. You don't need to know how to code.
 
 ## Start
 
