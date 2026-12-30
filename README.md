@@ -25,6 +25,10 @@ Say "I want to share this with a teammate." Claude tells you what you have to sh
 for it. Send them the file. They drop it into Claude, and it sets up Sourdough, helps them get their own keys, and builds
 the same tools for them. Your keys and data aren't in it.
 
+You choose what goes in it, so a manager with a hundred connections can send someone just the five they need. The file
+decides what gets built. What each person can actually see depends on their own key, so give people keys with only the
+access they need.
+
 **Did someone send you a file?** Do steps 1 and 2 above, then drop the file into the chat and say "Set this up for me."
 
 ## Things to ask for
@@ -33,6 +37,12 @@ the same tools for them. Your keys and data aren't in it.
 - "Catch me up on what I missed in Discord."
 - "Every morning, check these websites and tell me if one is down."
 - "Turn the CSV files I drop in this folder into one clean spreadsheet."
+
+## Why it works this way
+
+Your copy is meant to get messy. Build whatever you want in it, and don't worry about keeping it tidy enough to share. When
+someone wants what you have, you send instructions instead of code, and their Claude builds a version that fits them.
+This project stays small, and everyone's copy ends up a little different.
 
 ## Good to know
 

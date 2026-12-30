@@ -19,9 +19,24 @@ Let them choose by talking. If they already said what to share, don't ask again.
 
 - **Who it's for,** so the file fits how comfortable they are with computers.
 - **Whose accounts it uses.** Normally the other person gets their own keys. If they should all use one account, such as
-  a bot that an admin has already approved, the file says to ask the sender for that key privately.
+  a bot that an admin has already approved, the file says to ask the sender for that key privately. Only do this when
+  the other person may see everything that key can reach.
 - **Settings that point at something shared,** such as a team spreadsheet or server. Include the link or ID only if the
   person says yes. Otherwise, the file tells the other Claude to ask for it.
+
+### When the other person should have less
+
+The sender may have hundreds of connections and the other person may need five, or the sender may see private information
+that the other person shouldn't. Fit the file to the other person's job, not to what the sender has.
+
+- **Start from what they need to do** and include only that. Fewer, clearer tools are better than everything that might help.
+- **Cut inside a tool too.** If it handles both private and ordinary information, describe only the ordinary part, as if
+  that were the whole tool. Leave out the requests, fields and sample output for the rest.
+- **Don't mention in the file that anything was left out.** Tell the sender in the chat instead.
+- **Limit the key as well.** Leaving something out of the file keeps things simple, but it doesn't block access, because their
+  Claude can build anything their key allows. The key's permissions are the real lock. Have the other person use their own key
+  or login with only the access they need, never the sender's. If the service can't limit it that far, tell the sender
+  before they send the file.
 
 ## 2. Write the file
 
