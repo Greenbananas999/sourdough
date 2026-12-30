@@ -19,6 +19,14 @@ computer, and asks for you only when it needs you. You don't need to know how to
 
 Claude does the rest.
 
+## Share your setup
+
+Say "I want to share this with a teammate." Claude tells you what you have to share, then makes one file with the instructions
+for it. Send them the file. They drop it into Claude, and it sets up Sourdough, helps them get their own keys, and builds
+the same tools for them. Your keys and data aren't in it.
+
+**Did someone send you a file?** Do steps 1 and 2 above, then drop the file into the chat and say "Set this up for me."
+
 ## Things to ask for
 
 - "Tell me where all my packages are."
@@ -33,7 +41,6 @@ Claude does the rest.
 - **Don't paste keys into the chat.** Claude saves them another way. They're stored as plain text on your
   computer, so keep the folder out of OneDrive, iCloud and Dropbox.
 - **New computer?** Set up Sourdough there, then copy your `workspace/` folder into it privately.
-- **Sharing a tool?** Send only its folder from `workspace/tools/`. The other person uses their own keys.
 - **Want an older version?** Ask Claude to switch, or see [all versions](https://github.com/Greenbananas999/sourdough/releases).
 
 ## If you're an AI agent
@@ -47,3 +54,4 @@ Someone gave you this link because they want Sourdough on their computer. Do the
 3. Run `git clone https://github.com/Greenbananas999/sourdough.git` there. Without git, download and unzip
    `https://github.com/Greenbananas999/sourdough/archive/refs/heads/main.zip` instead.
 4. Read `CLAUDE.md` in the new folder and follow it, starting with `.claude/skills/setup/SKILL.md`.
+5. If they gave you a setup file, follow `.claude/skills/use-setup/SKILL.md` next.

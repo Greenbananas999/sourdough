@@ -11,5 +11,6 @@ The first version.
 - Connecting services, with Claude doing most of the work of getting an API key
 - Saving a key straight from the clipboard, so it never goes in the chat
 - Rate limits looked up and kept to for every service
+- Sharing a setup with someone else as one file, which their Claude builds from
 - Recipes for Airtable, Discord, FedEx, OpenAI and Slack
 - Switching between versions

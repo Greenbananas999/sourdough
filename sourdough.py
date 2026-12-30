@@ -7,6 +7,7 @@
   paste NAME         save the key you just copied, straight from the clipboard
   open               open the key file in a text editor
   run COMMAND ...    run a tool with your keys and rate limits available
+  check FILE         look for keys and private details in a file before sharing it
   limits             show the rate limit recorded for each service
   link               print a link that opens this folder in the Claude app
   launch             open this folder in the Claude app
@@ -23,6 +24,18 @@ ROOT = Path(__file__).resolve().parent
 WORKSPACE = ROOT / "workspace"
 KEYS = WORKSPACE / "keys.env"
 NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
+LOOKS_LIKE_KEY = re.compile(
+    r"\b(sk-|sk_live_|xox[a-z]-|xapp-|gh[a-z]_|github_pat_|glpat-|AKIA|AIza|ya29\.|eyJ|pat[A-Za-z0-9]{14}\.)[\w./+-]{8,}"
+    r"|hooks\.slack\.com/services/\w+|discord(app)?\.com/api/webhooks/\d+"
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY|\b[\w-]{23,28}\.[\w-]{6}\.[\w-]{27,}")
+LOOKS_PRIVATE = {
+    "an email address": re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"),
+    "a phone number": re.compile(r"(?<![\w-])(\+\d{1,3}[ .-]?)?\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}(?![\w-])"),
+    "a link to a private document": re.compile(
+        r"(docs|drive)\.google\.com/\S+/d/|drive\.google\.com/|notion\.so/\w|discord\.(gg|com/channels)/\w|sharepoint\.com"),
+    "a long ID": re.compile(r"(?<![\w.-])\d{12,}(?![\w.-])"),
+    "a folder on this computer": re.compile(r"[A-Za-z]:\\Users\\\w|/(Users|home)/\w"),
+}
 SYNCED = ("onedrive", "dropbox", "icloud", "mobile documents", "google drive", "googledrive", "cloudstorage")
 
 KEYS_HEADER = """\
@@ -46,7 +59,7 @@ def save_private(text):
 
 
 def setup():
-    for folder in ("tools", "data", "recipes"):
+    for folder in ("tools", "data", "recipes", "shared"):
         (WORKSPACE / folder).mkdir(parents=True, exist_ok=True)
     if not KEYS.exists():
         save_private(KEYS_HEADER)
@@ -166,6 +179,23 @@ def app_link():
     return f"claude://code/new?folder={quote(str(ROOT), safe='')}"
 
 
+def check(files):
+    if len(files) != 1 or not Path(files[0]).is_file():
+        sys.exit("Say which file to check.")
+    text = Path(files[0]).read_text(encoding="utf-8-sig")
+    # Short values, such as a yes or a number, would match by accident.
+    keys = {name: value for name, value in load().items() if len(value) >= 6}
+    problems = [f"PROBLEM: contains the value of {name}" for name, value in keys.items()
+                if value in text or quote(value, safe="") in text]
+    warnings = []
+    for number, line in enumerate(text.splitlines(), 1):
+        if LOOKS_LIKE_KEY.search(line):
+            problems.append(f"PROBLEM: line {number} has something that looks like a key")
+        warnings += [f"WARNING: line {number} has {what}" for what, pattern in LOOKS_PRIVATE.items() if pattern.search(line)]
+    print("\n".join(problems + warnings) or "Nothing private found.")
+    sys.exit(1 if problems else 0)
+
+
 def run(command):
     if not command:
         sys.exit("Say what to run, for example: run python3 workspace/tools/weather/weather.py")
@@ -200,6 +230,8 @@ def main():
         print(f"Key file: {KEYS}")
     elif action == "run":
         run(rest)
+    elif action == "check":
+        check(rest)
     elif action == "limits":
         import polite
         print(polite.summary())

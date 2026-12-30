@@ -69,4 +69,8 @@ When something needs a service you can't reach yet, use the `connect` skill. For
 If a tool should run on a schedule, set that up for them, choose how often from its rate limit, and tell them
 their computer has to be on.
 
-To update Sourdough or go back to an older version, use the `versions` skill.
+## Sharing and versions
+
+- To send this setup, or part of it, to someone else, use the `share` skill.
+- When someone sent them a setup file, use the `use-setup` skill.
+- To update Sourdough or go back to an older version, use the `versions` skill.

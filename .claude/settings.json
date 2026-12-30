@@ -48,7 +48,13 @@
       "PowerShell(py sourdough.py open)",
       "PowerShell(py sourdough.py limits)",
       "PowerShell(py sourdough.py link)",
-      "PowerShell(py sourdough.py launch)"
+      "PowerShell(py sourdough.py launch)",
+      "Bash(python3 sourdough.py check *)",
+      "Bash(python sourdough.py check *)",
+      "Bash(py sourdough.py check *)",
+      "PowerShell(python3 sourdough.py check *)",
+      "PowerShell(python sourdough.py check *)",
+      "PowerShell(py sourdough.py check *)"
     ],
     "deny": [
       "Read(/workspace/keys.env)"

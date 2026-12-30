@@ -15,7 +15,8 @@ Do all of this yourself, quickly, and don't narrate each step.
    Sourdough somewhere that isn't synced before any keys are added, and tell them where it is now.
 3. **Write down what you know** in `workspace/NOTES.md`: the Python command that works here, how comfortable they seem
    with computers, and anything they've told you about what they want. Leave out private details that a tool doesn't need.
-4. **Carry on with what they wanted.** If they already said what they'd like, start on it now. If not, tell them in
+4. **Carry on with what they wanted.** If they already said what they'd like, start on it now. If they
+   gave you a setup file from someone else, use the `use-setup` skill. Otherwise, tell them in
    a sentence or two what Sourdough can do, using examples that fit what you know about them, and let the
    conversation go from there.
 
