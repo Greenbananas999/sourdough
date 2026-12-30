@@ -13,5 +13,14 @@ who that is before you start.
   `X-RateLimit-*` reply headers. Record 5 calls per second, and slow down when `X-RateLimit-Remaining` reaches 0.
 - **Penalty:** 10,000 failed calls (401, 403 or 429) in 10 minutes gets the address blocked. Stop on a 401.
 
+**If the bot has to wait or isn't approved,** offer the best of these:
+
+- **Make the ask easy.** Write the admin a short message with the invite link, saying the bot can only read, and that they can
+  hide any channel from it. A bot limited to one or two channels is easier to approve.
+- **Follow announcement channels.** On a server with announcement channels, **Follow** sends their published posts to a server the
+  person owns, where they can approve their own bot. It only covers announcements.
+- **Paste or screenshot** a busy channel for a summary. It works right away.
+
 Sources: [rate limits](https://docs.discord.com/developers/topics/rate-limits),
-[API reference](https://docs.discord.com/developers/reference)
+[API reference](https://docs.discord.com/developers/reference),
+[following channels](https://support.discord.com/hc/en-us/articles/360028384531-Channel-Following-FAQ)

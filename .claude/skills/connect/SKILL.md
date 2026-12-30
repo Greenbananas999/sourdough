@@ -1,6 +1,6 @@
 ---
 name: connect
-description: Connect to an outside service, app, website or API, or get information from one, in the fastest free way, whether that's online, a connector, the browser or an API key. Use when they want something from a service or site, when you can't reach something because it needs a login or key, when a request fails with 401 or 403, or when they mention an API key.
+description: Connect to an outside service, app, website or API, or get information from one, in the fastest free way, whether that's online, a connector, the browser or an API key. Use when they want something from a service or site, when you can't reach something or the usual way is blocked, when a request fails with 401 or 403, or when they mention an API key.
 ---
 
 # Connect a service
@@ -38,6 +38,31 @@ If you get the answer without a key, skip to step 5.
 - **Only read,** unless they asked for a change.
 - **Be a good visitor.** Open only the pages you need, at a normal pace, and don't copy a site in bulk. If the site's
   terms don't allow automated use, or it shows a block or a CAPTCHA, don't work around it. Use another way.
+
+### When the usual ways don't work
+
+Don't stop at "that's not possible." The job is to get them to their data, so work out where else it exists and how it could
+reach them. Some places to look:
+
+- **Something the service already sends:** email alerts you can read through an email connector, calendar feeds, RSS,
+  webhooks, scheduled reports.
+- **An official export:** a CSV download, a data request or a backup file that a tool can read.
+- **Somewhere it's already copied:** a shared spreadsheet, a synced folder, an app on their computer.
+- **Another source for the same facts:** public data, a partner's site, a different service with a free API.
+- **Someone who can open the door:** an admin who can approve a bot, share a view or add a forwarding rule. Write the
+  message for the person to send.
+- **A free automation service** that can move it somewhere you can read.
+- **A small manual step:** pasting, a screenshot or dropping in a file. It's fine for now while something better is set up.
+
+Rank what you find: free before paid, then the quickest to set up, then what will keep working as they use it more.
+
+- **One clear winner that's free and easy to undo:** go with it, and say in a line why.
+- **A real trade-off:** offer the best two or three, one line each, with setup time, cost and what they'd miss. Say which you'd
+  pick. A quick way now and a better way later is often the best answer.
+
+**Stay on the right side of the line.** Only get data the person is allowed to see, in ways that are legal and that the service
+allows. Never use someone else's login, get around a block, paywall or permission, or hide what a tool is doing. If the only
+way left crosses that line, say so plainly and give the closest thing that doesn't.
 
 ### If it costs money
 
