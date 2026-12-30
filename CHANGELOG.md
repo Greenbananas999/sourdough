@@ -3,6 +3,11 @@
 Every version stays available on the [releases page](https://github.com/Greenbananas999/sourdough/releases).
 To use an older one, tell Claude which version you want. Your `workspace/` folder isn't touched.
 
+## 0.1.1
+
+- When one way to connect doesn't work out, only the way that works is kept and suggested
+- Websites are used more readily when an API is too much setup, starting with FedEx
+
 ## 0.1.0
 
 The first version.

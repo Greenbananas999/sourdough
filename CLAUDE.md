@@ -16,7 +16,7 @@ Everything goes in `workspace/`, which git ignores. Organize it however suits th
 - `tools/<name>/`: code, or just written steps when a search or the browser does the job. Add a short README with how to run it.
 - `data/`: downloads, spreadsheets and results
 - `keys.env`: API keys
-- `NOTES.md`: what you've built, how to run it, and what to remember. Keep it current, because it's all the next session knows.
+- `NOTES.md`: what you've built, how to run it, and what to remember. List only ways that work. Keep it current, because it's all the next session knows.
 
 Setup also adds a small `sourdough` skill to the person's own AI settings, so they can use all this from any project. When you
 add or remove something, update what it says it can do, with everything in one list:

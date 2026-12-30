@@ -14,7 +14,7 @@ the services and builds the tools. It has instructions, not code.
    rules." Don't add any they didn't ask for. If they've already said what to share, go straight to writing it.
 2. **Write it** to `workspace/shared/<short-name>-sourdough.md`, using [template.md](template.md). Read the code, not only the
    notes. Include everything that would save the other Claude time: exact links and clicks for each key, addresses, fields,
-   limits, odd behavior, fixes, and what good output looks like. Length doesn't matter.
+   limits, odd behavior, fixes, only the way that works now and not ones that were dropped, and what good output looks like. Length doesn't matter.
 3. **Check it.** Leave out keys, saved data and private details, then run
    `python3 sourdough.py check workspace/shared/<short-name>-sourdough.md` and fix what it finds.
 4. **Hand it over.** Link the file and tell them to send it as an attachment. The other person gets their own keys. If they'll

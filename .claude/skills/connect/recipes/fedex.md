@@ -1,8 +1,14 @@
 # FedEx
 
-Checked 2026-12-30. It takes a FedEx login and an organization on the developer site, which may ask for a shipping
-account number. For a few packages now and then, skip the key: open
-`https://www.fedex.com/fedextrack/?trknbr=NUMBER` for them, which shows the status.
+Checked 2026-12-30.
+
+**Use the website first.** Open `https://www.fedex.com/fedextrack/?trknbr=NUMBER` in the browser and read the status, latest scan
+and delivery date. It needs no key or account, and it's enough for most people.
+
+## The API, only for lots of packages or a schedule
+
+It's a lot of setup: a FedEx login and an organization on the developer site, which may ask for a shipping account number. Tell
+the person that before they start.
 
 - **Start:** https://developer.fedex.com/api/en-us/home.html > sign in > **My Projects**
 - **First time only:** **Create an organization**, as a company that ships with FedEx.
