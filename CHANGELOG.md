@@ -8,6 +8,7 @@ To use an older one, tell Claude which version you want. Your `workspace/` folde
 The first version.
 
 - Setup that Claude runs for you from just the link
+- A quick guide and a test to try as soon as something is ready
 - Connecting services, with Claude doing most of the work of getting an API key
 - Saving a key straight from the clipboard, so it never goes in the chat
 - Rate limits looked up and kept to for every service

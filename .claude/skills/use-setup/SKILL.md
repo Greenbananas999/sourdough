@@ -41,5 +41,5 @@ Give them something that works early. Don't wait for every service before you sh
 
 ## 4. Finish
 
-Run the file's own checks. Then tell them what works, what's still waiting and on whom, and one thing to try now. Record the
+Run the file's own checks. Then finish with "When something is ready" in `CLAUDE.md`, with a test for something from this file. Record the
 tools, and who the setup came from, in `workspace/NOTES.md`.

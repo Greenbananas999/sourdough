@@ -72,7 +72,7 @@ Don't keep retrying a rejected key. Some services block an address after repeate
 
 ## 5. Build what they asked for
 
-Follow "Building a tool" in `CLAUDE.md`, then show them the real result. A missing key, rejected key, used-up limit or
+Follow "Building a tool" in `CLAUDE.md`, show them the real result, and finish with "When something is ready". A missing key, rejected key, used-up limit or
 empty result should each give a message that says what to do next.
 
 ## 6. Remember it

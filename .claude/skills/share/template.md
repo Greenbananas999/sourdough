@@ -53,6 +53,7 @@ for building tools with Claude.
   ```
 
 - **It works when:** {checks to run}
+- **First thing to try:** {a safe, read-only request in the person's words that gives a real result in seconds}
 
 ### Ask them about
 

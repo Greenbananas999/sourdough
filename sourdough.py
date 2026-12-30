@@ -9,8 +9,8 @@
   run COMMAND ...    run a tool with your keys and rate limits available
   check FILE         look for keys and private details in a file before sharing it
   limits             show the rate limit recorded for each service
-  link               print a link that opens this folder in the Claude app
-  launch             open this folder in the Claude app
+  link [PROMPT]      print a link that opens this folder in the Claude app, with a prompt filled in
+  launch [PROMPT]    open this folder in the Claude app, with a prompt filled in
 """
 import os
 import re
@@ -175,8 +175,9 @@ def open_target(target, editor=False):
         print("Couldn't open it automatically.")
 
 
-def app_link():
-    return f"claude://code/new?folder={quote(str(ROOT), safe='')}"
+def app_link(prompt=""):
+    link = f"claude://code/new?folder={quote(str(ROOT), safe='')}"
+    return link + (f"&q={quote(prompt, safe='')}" if prompt else "")
 
 
 def check(files):
@@ -236,10 +237,11 @@ def main():
         import polite
         print(polite.summary())
     elif action == "link":
-        print(app_link())
+        print(app_link(" ".join(rest)))
     elif action == "launch":
-        open_target(app_link())
-        print(app_link())
+        link = app_link(" ".join(rest))
+        open_target(link)
+        print(link)
     else:
         sys.exit(__doc__)
 
